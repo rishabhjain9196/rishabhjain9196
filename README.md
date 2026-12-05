@@ -39,21 +39,22 @@
 <details open>
 <summary><b>Microsoft</b> · Senior Software Engineer, Azure SQL Database · 2024 to present</summary>
 
-- Optimise resource usage through differential overbooking and CPU allocation.
-- Own failover KPIs, with bi-weekly reporting to leadership.
-- Lead migrations from Logical Master to Transparent Serverless across regions.
-- Improve failover telemetry used by about 10 on-call rotations.
+- Lead **CPU resource-governance direction**: rebalancing vision, KPIs, dashboards and design reviews; implemented per-core overbooking limits, rolled out worldwide.
+- Led **network telemetry-quality work**, cutting invalid worker samples from 2.3% to under 0.001% across all production clusters.
+- Built enhanced failover diagnostics, automated alerting and safety-gated automatic failover; drive fortnightly failover KPI reviews.
+- Built an **AI investigation agent** with 30+ skills, adopted team-wide, and an **AI-assisted code-analysis workflow** that found and fixed about 10 latent defects.
+- Led cross-region migrations of system databases to a serverless architecture; designed multi-socket CPU governance; mentored four engineers.
 
-`C#` `.NET` `Azure SQL` `Kusto` `Resource governance`
+`C++` `Kusto` `Service Fabric` `WinDbg` `Python` `Resource governance`
 </details>
 
 <details>
 <summary><b>Google</b> · Software Engineer L4, Encrypted Editors for Docs, Sheets and Slides · 2021 to 2024</summary>
 
-- Led 7 engineers to reach 100% encrypted Sheets import fidelity and 99.99%+ export reliability across 50B+ documents.
-- Designed encrypted imports for Excel, Office binary and Word formats.
-- Implemented encrypted Takeout for global wipeout compliance.
-- Conducted 50+ interviews and mentored engineers.
+- Technical lead for 7 engineers on **client-side-encrypted import and export**: chunked-import fidelity from 93.3% to 100%, and 99.99%+ export reliability across 50B+ documents.
+- Designed encrypted imports for Excel, Office binary and Word formats, processed in browser Web Workers.
+- Implemented encrypted Takeout export for global wipeout compliance, at parity with server-side performance.
+- Received the **Google Cloud Tech Impact Award (2022)** and **three Grungy Awards**; conducted 50+ interviews and managed an intern.
 
 `Java` `Web Workers` `Spanner` `Encryption`
 </details>
@@ -70,7 +71,7 @@
 </details>
 
 <details>
-<summary><b>Kuliza</b> · Software Developer, HDFC Brandsite and CMS · 2018</summary>
+<summary><b>Kuliza</b> · Software Developer Intern, HDFC Brandsite and CMS · 2018</summary>
 
 - Implemented async caching, role-based access control, and lead generation and aggregation workflows.
 </details>
@@ -147,7 +148,7 @@
 
 - **Bi-modal emotion recognition:** Audio-visual emotion detection with CNNs, Keras, TensorFlow, Dlib and PyAudioAnalysis. Major project at JIIT, 2017.
 - **Demand-supply workforce heatmaps:** ML-based demand-supply prediction for moving workers in consumer-producer apps. [Zomato Hackathon](https://github.com/rishabhjain9196/ZomatoHack---Throttling-Error), 2019.
-- **ConMan:** Stale-configuration detection and drift prevention to improve reliability and on-call debugging. Microsoft Hackathon 2025.
+- **Configuration drift detector:** Stale-configuration and drift detection for faster on-call debugging. Microsoft Hackathon 2025.
 - **Exploratory data analysis:** Traffic collision hotspots, using Python, Pandas, Matplotlib and Seaborn.
 - **Writing:** [Key-value database internals](https://medium.com/swlh/key-value-pair-database-internals-18f52c36bb70), published in The Startup on Medium.
 
@@ -173,11 +174,12 @@
 
 ## Awards and recognition
 
-| Industry | Details |
+| Industry and leadership | Details |
 | --- | --- |
 | Google Cloud Tech Impact Award | 2022, for the client-side encryption project. |
 | Google Grungy Awards | Received 3+ times for critical tech debt, infrastructure and reliability work. |
 | Zomato Hackathon, 3rd place | 2019, for a demand-supply ML heatmap prediction engine. |
+| Head of the Technical Committee | JIIT Noida, 2015–16, hosting technical-fest events. |
 
 | Competitive programming | Result |
 | --- | --- |
